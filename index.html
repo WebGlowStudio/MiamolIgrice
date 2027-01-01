@@ -5,29 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1a1410">
-<meta name="description" content="Miamol — kolekcija igrica na jednom mestu.">
-<title>Miamol — Kolekcija igrica</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Miamol — studio za mini-igrice i interaktivne čestitke.">
+<title>Miamol — Studio za igrice i interaktivne čestitke</title>
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 <style>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="miamol-mark" viewBox="0 0 64 64"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d79f"/><stop offset=".45" stop-color="#c9a25a"/><stop offset="1" stop-color="#8a6531"/></linearGradient><linearGradient id="mb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#120e0b"/></linearGradient></defs><rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#mb)"/><rect x="4.5" y="4.5" width="55" height="55" rx="12.5" fill="none" stroke="url(#mg)" stroke-width="1.1"/><path d="M32 7.2c.55 2.9 1.75 4.1 4.65 4.65-2.9.55-4.1 1.75-4.65 4.65-.55-2.9-1.75-4.1-4.65-4.65 2.9-.55 4.1-1.75 4.65-4.65z" fill="url(#mg)"/><path fill="url(#mg)" fill-rule="evenodd" d="M13.5 49V24.5h6.1L32 38.2l12.4-13.7h6.1V49h-5.6V32.9L34.3 44.6h-4.6L19.1 32.9V49z"/><path d="M17 52.6h30" stroke="url(#mg)" stroke-width="1.1" stroke-linecap="round"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="miamol-mark" viewBox="0 0 64 64"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d79f"/><stop offset=".45" stop-color="#c9a25a"/><stop offset="1" stop-color="#8a6531"/></linearGradient><linearGradient id="mb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#120e0b"/></linearGradient></defs><rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#mb)"/><rect x="4.5" y="4.5" width="55" height="55" rx="12.5" fill="none" stroke="url(#mg)" stroke-width="1.1"/><g fill="url(#mg)"><ellipse cx="26.6" cy="18.2" rx="3.4" ry="2.5" transform="rotate(-22 26.6 18.2)"/><ellipse cx="37.2" cy="16.6" rx="3.4" ry="2.5" transform="rotate(-22 37.2 16.6)"/><path d="M29.3 17.2V8.6l10.2-2.2v9.2h-1.9V9.1l-6.4 1.4v6.7z"/></g><path fill="url(#mg)" fill-rule="evenodd" d="M13.5 50V26h6.1L32 39.4 44.4 26h6.1v24h-5.6V34.2L34.3 45.6h-4.6L19.1 34.2V50z"/><path d="M17 53.6h30" stroke="url(#mg)" stroke-width="1.1" stroke-linecap="round"/></symbol></svg>
 <a class="skip" href="#igrice">Preskoči na igrice</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#vrh" aria-label="Miamol, početna">
       <svg class="brand-mark" aria-hidden="true"><use href="#miamol-mark"/></svg>
-      <span class="brand-text"><span class="brand-name">MIAMOL</span><span class="brand-sub">Kolekcija igrica</span></span>
+      <span class="brand-text"><span class="brand-name">MIAMOL</span><span class="brand-sub">Studio za igrice i čestitke</span></span>
     </a>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Otvori meni"><span></span></button>
     <nav class="nav" id="nav" aria-label="Glavni meni">
       <a href="#igrice">Igrice</a>
-      <a href="#o-miamolu">O Miamolu</a>
+      <a href="#cestitke">Čestitke</a>
+      <a href="#o-miamolu">O studiju</a>
       <button class="btn nav-cta" type="button" data-random style="min-height:42px">Slučajna igrica</button>
     </nav>
   </div>
@@ -36,32 +37,64 @@
 <main id="vrh">
   <section class="hero" aria-labelledby="heroTitle">
     <div class="wrap hero-inner">
-      <div>
-        <p class="eyebrow"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0c.7 5.6 3.7 8.6 10 10-6.3 1.4-9.3 4.4-10 10C9.3 14.4 6.3 11.4 0 10 6.3 8.6 9.3 5.6 10 0z" fill="#f2d49c"/></svg>Miamol igrice</p>
-        <h1 id="heroTitle">Male igrice za <em>velike osmehe</em></h1>
-        <p class="lead">Sve Miamol igrice na jednom mestu: arkadne avanture, slagalice, društvene igre i mirne igrice za laku noć. Izaberi omiljenu ili prepusti izbor slučaju.</p>
-        <div class="hero-actions">
-          <button class="btn btn-gold" type="button" data-random>Slučajna igrica</button>
-          <a class="btn btn-ghost" href="#igrice">Pogledaj sve igrice</a>
-        </div>
-        <p class="random-note" id="randomNote" aria-live="polite"></p>
-        <div class="hero-stats">
-          <div class="stat"><b data-total>36</b><span>igrica u kolekciji</span></div>
-          <div class="stat"><b>5</b><span>kategorija</span></div>
-          <div class="stat"><b>1 klik</b><span>i igrica se otvara</span></div>
-        </div>
+      <svg class="hero-logo" aria-hidden="true"><use href="#miamol-mark"/></svg>
+      <p class="eyebrow"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0c.7 5.6 3.7 8.6 10 10-6.3 1.4-9.3 4.4-10 10C9.3 14.4 6.3 11.4 0 10 6.3 8.6 9.3 5.6 10 0z" fill="#f2d49c"/></svg>Miamol studio · portfolio</p>
+      <h1 id="heroTitle">Male igrice i čestitke<br>koje <em>donose osmeh.</em></h1>
+      <p class="lead">Miamol pravi mini-igrice i interaktivne čestitke koje rade pravo u pregledaču, lepo na telefonu i na računaru. Ovde su na jednom mestu, igrice posebno, a čestitke posebno.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#igrice">Pogledaj igrice</a>
+        <a class="btn btn-ghost" href="#cestitke">Pogledaj čestitke</a>
       </div>
-      <div class="hero-emblem" aria-hidden="true">
-        <svg class="big"><use href="#miamol-mark"/></svg>
-        <span class="wordmark">MIAMOL</span>
+      <div class="hero-stats">
+        <div class="stat"><b data-total>31</b><span>igrica</span></div>
+        <div class="stat"><b data-cards>7</b><span>interaktivnih čestitki</span></div>
+        <div class="stat"><b>1 klik</b><span>i sve se otvara</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillars" id="o-miamolu" aria-labelledby="pillarsTitle">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="kicker">Šta radimo</p>
+        <h2 id="pillarsTitle">Mali studio za velike osmehe</h2>
+        <p class="sec-lead">Ime Miamol nastalo je od Mie i Molly, dva kovrdžava lagota koji vole da skaču. Svaki projekat pravimo od nule, sa svojom pričom, likovima i izgledom.</p>
+      </div>
+      <div class="pillar-grid">
+        <article class="pillar">
+          <span class="pillar-num">01</span>
+          <h3>Mini-igrice po meri</h3>
+          <p>Arkadne avanture, slagalice, društvene igre i mirne igrice za laku noć, sa likovima i pričom po želji.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">02</span>
+          <h3>Interaktivne čestitke</h3>
+          <p>Rođendanske i novogodišnje čestitke koje se otvaraju, igraju i pamte, kao mali poklon na linku.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">03</span>
+          <h3>Spremno za telefon i računar</h3>
+          <p>Sve radi u pregledaču, bez instaliranja, i lepo izgleda na svakom ekranu.</p>
+        </article>
       </div>
     </div>
   </section>
 
   <section class="collection" id="igrice" aria-labelledby="colTitle">
     <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Portfolio · Igrice</p>
+        <h2 id="colTitle">Igrice</h2>
+        <p class="sec-lead">Samo igrice: arkadne avanture, slagalice, društvene i opuštajuće igre. Filtriraj po kategoriji, pretraži ili prepusti izbor slučaju.</p>
+      </div>
       <div class="toolbar">
-        <h2 class="section-title" id="colTitle">Sve igrice<small id="shownCount"></small></h2>
+        <div class="pills" role="group" aria-label="Filter po kategoriji">
+          <button class="pill" type="button" data-cat="sve" aria-pressed="true">Sve <span class="n" data-total>31</span></button>
+          <button class="pill" type="button" data-cat="arkada" aria-pressed="false">Arkada <span class="n" data-count="arkada"></span></button>
+          <button class="pill" type="button" data-cat="slagalica" aria-pressed="false">Slagalice <span class="n" data-count="slagalica"></span></button>
+          <button class="pill" type="button" data-cat="drustvena" aria-pressed="false">Društvene <span class="n" data-count="drustvena"></span></button>
+          <button class="pill" type="button" data-cat="opustajuca" aria-pressed="false">Opuštajuće <span class="n" data-count="opustajuca"></span></button>
+        </div>
         <div class="tools">
           <div class="search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -73,27 +106,40 @@
               <option value="az">Po nazivu (A–Š)</option>
             </select>
           </label>
+          <button class="btn btn-dark" type="button" data-random>Slučajna igrica</button>
         </div>
       </div>
-      <div class="pills" role="group" aria-label="Filter po kategoriji" style="margin-bottom:24px">
-        <button class="pill" type="button" data-cat="sve" aria-pressed="true">Sve <span class="n" data-total>36</span></button>
-        <button class="pill" type="button" data-cat="arkada" aria-pressed="false">Arkada <span class="n" data-count="arkada"></span></button>
-        <button class="pill" type="button" data-cat="slagalica" aria-pressed="false">Slagalice <span class="n" data-count="slagalica"></span></button>
-        <button class="pill" type="button" data-cat="drustvena" aria-pressed="false">Društvene <span class="n" data-count="drustvena"></span></button>
-        <button class="pill" type="button" data-cat="opustajuca" aria-pressed="false">Opuštajuće <span class="n" data-count="opustajuca"></span></button>
-        <button class="pill" type="button" data-cat="novogodisnja" aria-pressed="false">Novogodišnje <span class="n" data-count="novogodisnja"></span></button>
-      </div>
+      <p class="result-line"><span id="shownCount"></span><span class="random-note" id="randomNote" aria-live="polite"></span></p>
       <div class="grid" id="grid"></div>
       <p class="empty" id="empty" hidden>Nema igrica za ovu pretragu. Probaj drugu reč ili izaberi „Sve“.</p>
     </div>
   </section>
 
-  <section class="about" id="o-miamolu" aria-labelledby="aboutTitle">
-    <div class="wrap about-inner">
-      <svg class="mark" aria-hidden="true"><use href="#miamol-mark"/></svg>
-      <div>
-        <h2 id="aboutTitle">O Miamolu</h2>
-        <p>Miamol je mala kolekcija igrica koje se igraju pravo u pregledaču, na telefonu ili računaru. Ime je nastalo od Mie i Molly, dva kovrdžava lagota koji vole da skaču, a neke igrice su nastale baš za njih i za drage ljude.</p>
+  <section class="cards-section" id="cestitke" aria-labelledby="cardsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Portfolio · Čestitke</p>
+        <h2 id="cardsTitle">Interaktivne čestitke</h2>
+        <p class="sec-lead">Rođendanske i novogodišnje čestitke koje se otvaraju na dodir, a neke kriju i malu igru. Svaka je poseban mali poklon.</p>
+      </div>
+      <div class="card-filters pills" role="group" aria-label="Filter čestitki">
+        <button class="pill" type="button" data-kind="sve" aria-pressed="true">Sve <span class="n" data-cards>7</span></button>
+        <button class="pill" type="button" data-kind="rodjendanska" aria-pressed="false">Rođendanske <span class="n" data-kind-count="rodjendanska"></span></button>
+        <button class="pill" type="button" data-kind="novogodisnja" aria-pressed="false">Novogodišnje <span class="n" data-kind-count="novogodisnja"></span></button>
+      </div>
+      <div class="grid" id="cardsGrid"></div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="ctaTitle">
+    <div class="wrap cta-inner">
+      <svg class="cta-logo" aria-hidden="true"><use href="#miamol-mark"/></svg>
+      <p class="kicker light">Miamol studio</p>
+      <h2 id="ctaTitle">Svaka igrica i čestitka može da se napravi <em>po tvojoj želji.</em></h2>
+      <p>Boje, likovi, imena, tekstovi i izgled prilagođavaju se prilici i osobi kojoj je poklon namenjen.</p>
+      <div class="hero-actions center-actions">
+        <a class="btn btn-gold" href="#igrice">Pogledaj igrice</a>
+        <a class="btn btn-ghost" href="#cestitke">Pogledaj čestitke</a>
       </div>
     </div>
   </section>
@@ -102,10 +148,11 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="footer-brand"><svg aria-hidden="true"><use href="#miamol-mark"/></svg><span>MIAMOL</span></div>
-    <p>Miamol · Sve igrice na jednom mestu · 2027</p>
+    <nav class="footer-nav" aria-label="Meni u podnožju"><a href="#igrice">Igrice</a><a href="#cestitke">Čestitke</a><a href="#o-miamolu">O studiju</a></nav>
+    <p>Miamol · Igrice i interaktivne čestitke · 2027</p>
   </div>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

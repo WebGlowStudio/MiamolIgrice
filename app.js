@@ -14,7 +14,7 @@
 
   // date = datum objave (za sortiranje)
   var GAMES = [
-    { repo: "SrecniVatromet", title: "Srećni vatromet", cat: "novogodisnja", date: "2027-01-01", art: "vatromet",
+    { repo: "SrecniVatromet", title: "Srećni vatromet", cat: "arkada", date: "2027-01-01", art: "vatromet",
       desc: "Nebo puno srećnih znakova: dodirni mesto gde ih ima najviše, pusti raketu i napravi lančani vatromet kroz svih 12 meseci 2027." },
     { repo: "KockicaSrece", title: "Kockica sreće", cat: "slagalica", date: "2026-12-31", art: "kockicesrece",
       desc: "Baci dve kockice i izaberi potez: zbir, razliku ili samo jednu kockicu. Pet nivoa u kojima biraš broj koji ti treba." },
@@ -34,8 +34,6 @@
       desc: "Žele sam skače, a ti ga prstom vodiš levo i desno uz kulu. Ako padne, balončić ga vrati gore. Bez žurbe." },
     { repo: "Zvezdanasoba", title: "Zvezdana soba", cat: "opustajuca", date: "2026-12-13", art: "soba",
       desc: "Mesto za mir, sreću i dobre poslove: složi sazvežđa u igri, uhvati zvezdu padalicu i zamisli želju, uz tarot, afirmacije i disanje." },
-    { repo: "MilicaRodjendan", title: "Srećan rođendan, Milice!", cat: "arkada", date: "2026-12-11", art: "milica",
-      desc: "Čarobna rođendanska čestitka-igra: dodirni pismo da počne čarolija, uhvati leteća pisma i duni svećicu na Peronu 9¾." },
     { repo: "Kappokap", title: "Kap po kap", cat: "opustajuca", date: "2026-12-09", art: "kap",
       desc: "Pomeraj medu levo i desno i hvataj kapi kiše. Svaka uhvaćena kap donosi jednu lepu misao." },
     { repo: "Sazvezdjeparova", title: "Sazvežđe parova", cat: "opustajuca", date: "2026-12-09", art: "parovi",
@@ -48,22 +46,14 @@
       desc: "Igra refleksa: tapni tačno kad je zlatna zvezda u zelenoj zoni. Pogodi što više puta, ali pazi, posle tri promašaja je kraj." },
     { repo: "Tihosazvezdje", title: "Tiho sazvežđe", cat: "opustajuca", date: "2026-12-03", art: "tihosazv",
       desc: "Zvezde, dah, zahvalnost i malo maštanja. Dodirni nebo, prati krug disanja i sačuvaj zahvalnost kao zvezdu. Bez poena, bez žurbe." },
-    { repo: "Pucniodsrece", title: "Pucni od sreće", cat: "arkada", date: "2026-12-03", art: "pucni",
-      desc: "Rođendanska čestitka-igra za Lukin 30. rođendan: skupljaj poljupce da napuniš srce, hvataj poklončiće i bombone, a kišu i limune zaobiđi." },
     { repo: "Zvezdanipoklon", title: "Zvezdana zarada", cat: "arkada", date: "2026-12-01", art: "zarada",
       desc: "Poveži zvezde u sazvežđa dodirujući ih redom i hvataj zlatnike koji padaju s neba. Kometa donosi duplu zaradu." },
     { repo: "Uspavanka", title: "Uhvati notu", cat: "arkada", date: "2026-12-01", art: "nota",
       desc: "Pomeraj gitaru prstom i hvataj crne note. Svaka uhvaćena nota svira sledeći ton pesmice, a budilnik, bubanj i trubu izbegavaj." },
-    { repo: "Zetovrodjendan", title: "Miloš hvata rođendan", cat: "arkada", date: "2026-12-01", art: "milos",
-      desc: "Rođendanska igrica: hvataj cigare, džojstike, poklončiće i viski sa ledom, a bombone zaobiđi jer se lepe. Svaki ulov svira notu pesme." },
-    { repo: "Srecnanovagodina", title: "Okiti jelku", cat: "novogodisnja", date: "2026-11-30", art: "jelka",
-      desc: "Izaberi boju, prevuci ukrase na jelku i dodaj zvezdu na vrh, pa upali sijalice. Novogodišnja čestitka za 2027. u kojoj sam ukrašavaš jelku." },
     { repo: "Najglupljaigrica", title: "Najgluplja igrica na svetu", cat: "slagalica", date: "2026-11-29", art: "najgluplja",
       desc: "Deset nivoa namerno zbunjujućih zadataka: dugmad lažu, uputstva varaju, a ponekad je najbolje ne dirati baš ništa." },
     { repo: "Sjajkonakuli", title: "Sjajko na kuli", cat: "arkada", date: "2026-11-25", art: "sjajko",
       desc: "Trči levo-desno i skači uz kulu u stilu Icy Tower. Što brže trčiš, to viši skok, a nizom skokova praviš kombo. Samo nemoj da padneš!" },
-    { repo: "Ljubimdapukne", title: "Ljubim da pukne", cat: "arkada", date: "2026-11-24", art: "ljubim",
-      desc: "Rođendanska čestitka-igra za Ivanin 40. rođendan: skupljaj poljupce da napuniš srce, hvataj poklončiće i bombone i stigni do torte." },
     { repo: "Ugasikisu", title: "Ugasi kišu", cat: "arkada", date: "2026-11-24", art: "kisa",
       desc: "Ljuti oblaci hoće da poplave dvorište. Tapni ih ili prevuci prstom da se smire, uhvati zlatne kapi i vrati sunce." },
     { repo: "Kockica", title: "Kockica", cat: "drustvena", date: "2026-11-23", art: "kockica",
@@ -86,6 +76,25 @@
       desc: "Izaberi svog konja, trči i skači preko prepreka i izdrži što duže možeš. Meri se vreme i najbolji rezultat." },
     { repo: "raznovrsnikviz", title: "Raznovrsni kviz", cat: "drustvena", date: "2026-07-17", art: "kviz",
       desc: "15 pitanja kroz 3 nivoa: geografija, nauka, istorija, sport, umetnost i još toga. Vreme za odgovor se skraćuje kako nivo raste." }
+  ];
+
+
+  var KINDS = { rodjendanska: "Rođendanska", novogodisnja: "Novogodišnja" };
+  var CARDS = [
+    { repo: "Patronus2027", title: "Expecto Patronum · Milica i Miloš", kind: "novogodisnja", art: "patronus",
+      desc: "Novogodišnja čarolija za 2027: izgovori „Expecto Patronum“ i pojavi se Patronus pod mesečinom, uz čestitku za Milicu i Miloša." },
+    { repo: "AIKreator2027", title: "Expecto Patronum · AI Kreator zajednica", kind: "novogodisnja", art: "aikreator",
+      desc: "Novogodišnja čarolija za AI Kreator zajednicu: plavi Patronus, mozak satkan od svetlosti, donosi čestitku za 2027. godinu." },
+    { repo: "MilicaRodjendan", title: "Srećan rođendan, Milice!", kind: "rodjendanska", art: "milica",
+      desc: "Čarobna rođendanska čestitka: dodirni pismo da počne čarolija, uhvati leteća pisma i duni svećicu na Peronu 9¾." },
+    { repo: "Pucniodsrece", title: "Pucni od sreće", kind: "rodjendanska", art: "pucni",
+      desc: "Rođendanska čestitka-igra za 30. rođendan: skupljaj poljupce da napuniš srce, hvataj poklončiće i bombone, a kišu i limune zaobiđi." },
+    { repo: "Zetovrodjendan", title: "Miloš hvata rođendan", kind: "rodjendanska", art: "milos",
+      desc: "Rođendanska čestitka-igra: hvataj cigare, džojstike, poklončiće i viski sa ledom, a bombone zaobiđi jer se lepe. Svaki ulov svira notu pesme." },
+    { repo: "Srecnanovagodina", title: "Okiti jelku · 2027", kind: "novogodisnja", art: "jelka",
+      desc: "Novogodišnja čestitka za 2027: izaberi boju, prevuci ukrase na jelku i dodaj zvezdu na vrh, pa upali sijalice." },
+    { repo: "Ljubimdapukne", title: "Ljubim da pukne", kind: "rodjendanska", art: "ljubim",
+      desc: "Rođendanska čestitka-igra za 40. rođendan: skupljaj poljupce da napuniš srce, hvataj poklončiće i bombone i stigni do torte." }
   ];
 
   /* ---------- ilustracije ---------- */
@@ -137,6 +146,30 @@
   }
 
   var ART = {
+    patronus: function (i) { return bg(i, true) + stars(30, 26) +
+      '<circle cx="262" cy="44" r="20" fill="#f2d49c" opacity=".9"/><circle cx="270" cy="38" r="17" fill="#1d1712"/>' +
+      '<g opacity=".95" fill="#cfe3f2" stroke="#eaf4fb" stroke-width="1.2" stroke-linejoin="round">' +
+      '<path d="M96 118c-2-16 8-30 26-34l14-4c4-2 8-8 10-16l4-12 4 12 8-10-2 14c8 2 14 8 16 14l12 4c4 1 4 5 0 6l-12 2c-2 8-8 14-16 16l-2 34h-8l-2-30-14 2-2 28h-8l-2-28c-8 2-14 8-16 16l-2 12h-8l2-22c-4-2-6-2-6-4z"/>' +
+      '<g fill="none" stroke="#cfe3f2" stroke-width="2.2" stroke-linecap="round"><path d="M149 56c-2-8-6-12-12-16M143 48c-5 0-8-3-9-7M140 43c-1-4 1-7 3-9M152 55c1-9 5-15 11-19M158 44c5-1 8-4 9-8M164 38c1-4 0-7-2-9"/></g>' +
+      '<path d="M96 112c-12 2-20-6-18-18" fill="none" stroke="#cfe3f2" stroke-width="4" stroke-linecap="round"/>' +
+      '</g>' +
+      '<g fill="#cfe3f2" opacity=".14"><ellipse cx="140" cy="104" rx="78" ry="58"/></g>' +
+      '<circle cx="170" cy="80" r="2" fill="#1d1712"/>' +
+      spark(62, 56, 0.9, "#cfe3f2") + spark(236, 140, 0.7, "#cfe3f2") + spark(214, 70, 0.6) +
+      '<path d="M0 172c70-10 150-8 320-4v32H0z" fill="#0e1a14"/>' +
+      '<path d="M226 176l-5-20h26l-5 20z" fill="#3a2a1c" stroke="' + GOLD + '" stroke-width="1.2"/><ellipse cx="234" cy="150" rx="3" ry="6" fill="#f6c667"/>'; },
+    aikreator: function (i) { return bg(i, true) + stars(31, 24) +
+      '<g fill="#9cc6ea" opacity=".16"><ellipse cx="160" cy="98" rx="90" ry="64"/></g>' +
+      '<g fill="#a9d0f0" fill-opacity=".22" stroke="#bfe0f7" stroke-width="2.2" stroke-linejoin="round">' +
+      '<path d="M156 52c-12-8-30-4-34 8-12 0-18 12-12 22-8 8-4 22 6 26 2 12 16 18 26 12 4 4 10 4 14 0V52z"/>' +
+      '<path d="M164 52c12-8 30-4 34 8 12 0 18 12 12 22 8 8 4 22-6 26-2 12-16 18-26 12-4 4-10 4-14 0V52z"/>' +
+      '</g>' +
+      '<path d="M160 54v66" stroke="#dff0fc" stroke-width="1.6" opacity=".8"/>' +
+      '<g fill="none" stroke="#e6f3fc" stroke-width="1.8" stroke-linecap="round" opacity=".95"><path d="M126 76c10-4 16 4 12 12-4 6-12 4-12-2M146 104c-8 2-8 12 0 12M136 64c4 6 10 6 12 0"/><path d="M194 76c-10-4-16 4-12 12 4 6 12 4 12-2M174 104c8 2 8 12 0 12M184 64c-4 6-10 6-12 0"/></g>' +
+      '<g stroke="#bfe0f7" stroke-width="1.2" opacity=".7"><path d="M118 132l-14 18M202 132l14 18M160 126v26"/></g>' +
+      '<g fill="#dff0fc"><circle cx="104" cy="150" r="2.5"/><circle cx="216" cy="150" r="2.5"/><circle cx="160" cy="154" r="2.5"/></g>' +
+      spark(66, 50, 0.9, "#cfe3f2") + spark(258, 56, 0.8, "#cfe3f2") +
+      '<path d="M0 172c60-10 120-6 180-8s100-4 140 0v36H0z" fill="#0c0907"/>'; },
     vatromet: function (i) { return bg(i, true) + stars(1, 22) +
       '<g stroke-linecap="round">' +
       '<g stroke="' + GOLD2 + '" stroke-width="2">' + burst(110, 78, 40) + '</g>' +
@@ -508,6 +541,21 @@
     document.querySelectorAll(".pill").forEach(function (p) { p.setAttribute("aria-pressed", p.dataset.cat === state.cat ? "true" : "false"); });
   }
 
+
+  var cardKind = "sve";
+  function renderCards() {
+    var gridC = document.getElementById("cardsGrid");
+    if (!gridC) return;
+    var list = CARDS.filter(function (c) { return cardKind === "sve" || c.kind === cardKind; });
+    gridC.innerHTML = list.map(function (c, k) {
+      return '<article class="card card-greeting" id="c-' + esc(c.repo) + '" data-repo="' + esc(c.repo) + '">' +
+        '<div class="thumb">' + artSVG(c, "c" + CARDS.indexOf(c)) + '<span class="badge kind-' + c.kind + '">' + KINDS[c.kind] + '</span></div>' +
+        '<div class="card-body"><h3>' + esc(c.title) + '</h3><p>' + esc(c.desc) + '</p>' +
+        '<div class="card-foot"><a class="play outline" href="' + BASE + esc(c.repo) + '/" target="_blank" rel="noopener">Otvori ' + ARROW + '<span class="sr-only"> ' + esc(c.title) + '</span></a></div>' +
+        '</div></article>';
+    }).join("");
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     grid = document.getElementById("grid");
     empty = document.getElementById("empty");
@@ -542,8 +590,22 @@
         if (e.key === "Escape" && nav.classList.contains("open")) { nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); menuBtn.focus(); }
       });
     }
+    document.querySelectorAll("[data-cards]").forEach(function (el) { el.textContent = CARDS.length; });
+    Object.keys(KINDS).forEach(function (k) {
+      var el = document.querySelector('[data-kind-count="' + k + '"]');
+      if (el) el.textContent = CARDS.filter(function (c) { return c.kind === k; }).length;
+    });
+    document.querySelectorAll(".pill[data-kind]").forEach(function (p) {
+      p.addEventListener("click", function () {
+        cardKind = p.dataset.kind;
+        document.querySelectorAll(".pill[data-kind]").forEach(function (x) { x.setAttribute("aria-pressed", x === p ? "true" : "false"); });
+        renderCards();
+      });
+    });
+    renderCards();
     render();
   });
 
   window.MIAMOL_GAMES = GAMES;
+  window.MIAMOL_CARDS = CARDS;
 })();
