@@ -95,7 +95,10 @@ button{font:inherit}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .card{display:flex;flex-direction:column;background:var(--card);border:1px solid #e3d5bd;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:96px}
 .card.is-picked{border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,136,68,.45), var(--shadow)}
-.thumb{position:relative;aspect-ratio:16/10;background:var(--black);border-bottom:1px solid #e3d5bd}
+.thumb{position:relative;aspect-ratio:16/10;background:#efe4d2;border-bottom:1px solid #e3d5bd;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.tag{align-self:flex-start;display:inline-block;background:#f6efe2;color:var(--gold-deep);border:1px solid var(--gold-line);font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:2px}
+.tag-kind{background:var(--black);color:var(--gold-light);border-color:#3a2d22}
 .thumb svg{width:100%;height:100%}
 .badge{position:absolute;left:12px;top:12px;background:rgba(255,253,249,.94);color:var(--gold-deep);border:1px solid var(--gold-line);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
 .card-body{display:flex;flex-direction:column;gap:8px;padding:18px 18px 18px;flex:1}

@@ -508,8 +508,8 @@
     grid.innerHTML = list.map(function (g) {
       var idx = GAMES.indexOf(g);
       return '<article class="card" id="g-' + esc(g.repo) + '" data-repo="' + esc(g.repo) + '">' +
-        '<div class="thumb">' + artSVG(g, idx) + '<span class="badge">' + CATS[g.cat] + '</span></div>' +
-        '<div class="card-body"><h3>' + esc(g.title) + '</h3><p>' + esc(g.desc) + '</p>' +
+        '<div class="thumb"><img src="thumbs/' + esc(g.repo) + '.webp" width="800" height="500" alt="Snimak ekrana: ' + esc(g.title) + '" loading="' + (idx < 3 ? 'eager' : 'lazy') + '" decoding="async"></div>' +
+        '<div class="card-body"><span class="tag">' + CATS[g.cat] + '</span><h3>' + esc(g.title) + '</h3><p>' + esc(g.desc) + '</p>' +
         '<div class="card-foot"><a class="play" href="' + BASE + esc(g.repo) + '/" target="_blank" rel="noopener">Igraj ' + ARROW + '<span class="sr-only"> ' + esc(g.title) + '</span></a></div>' +
         '</div></article>';
     }).join("");
@@ -549,8 +549,8 @@
     var list = CARDS.filter(function (c) { return cardKind === "sve" || c.kind === cardKind; });
     gridC.innerHTML = list.map(function (c, k) {
       return '<article class="card card-greeting" id="c-' + esc(c.repo) + '" data-repo="' + esc(c.repo) + '">' +
-        '<div class="thumb">' + artSVG(c, "c" + CARDS.indexOf(c)) + '<span class="badge kind-' + c.kind + '">' + KINDS[c.kind] + '</span></div>' +
-        '<div class="card-body"><h3>' + esc(c.title) + '</h3><p>' + esc(c.desc) + '</p>' +
+        '<div class="thumb"><img src="thumbs/' + esc(c.repo) + '.webp" width="800" height="500" alt="Snimak ekrana: ' + esc(c.title) + '" loading="lazy" decoding="async"></div>' +
+        '<div class="card-body"><span class="tag tag-kind">' + KINDS[c.kind] + '</span><h3>' + esc(c.title) + '</h3><p>' + esc(c.desc) + '</p>' +
         '<div class="card-foot"><a class="play outline" href="' + BASE + esc(c.repo) + '/" target="_blank" rel="noopener">Otvori ' + ARROW + '<span class="sr-only"> ' + esc(c.title) + '</span></a></div>' +
         '</div></article>';
     }).join("");
