@@ -92,9 +92,7 @@
     { repo: "Zetovrodjendan", title: "Miloš hvata rođendan", kind: "rodjendanska", art: "milos",
       desc: "Rođendanska čestitka-igra: hvataj cigare, džojstike, poklončiće i viski sa ledom, a bombone zaobiđi jer se lepe. Svaki ulov svira notu pesme." },
     { repo: "Srecnanovagodina", title: "Okiti jelku · 2027", kind: "novogodisnja", art: "jelka",
-      desc: "Novogodišnja čestitka za 2027: izaberi boju, prevuci ukrase na jelku i dodaj zvezdu na vrh, pa upali sijalice." },
-    { repo: "Ljubimdapukne", title: "Ljubim da pukne", kind: "rodjendanska", art: "ljubim",
-      desc: "Rođendanska čestitka-igra za 40. rođendan: skupljaj poljupce da napuniš srce, hvataj poklončiće i bombone i stigni do torte." }
+      desc: "Novogodišnja čestitka za 2027: izaberi boju, prevuci ukrase na jelku i dodaj zvezdu na vrh, pa upali sijalice." }
   ];
 
   /* ---------- ilustracije ---------- */
